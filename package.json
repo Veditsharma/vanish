@@ -1,0 +1,25 @@
+{
+  "name": "vanish",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Erase yourself from your webcam, or snap into dust, on random video chat sites. Runs fully on your device.",
+  "license": "MIT",
+  "author": "Vedit Sharma",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Veditsharma/vanish.git"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:dev": "node scripts/build.mjs --dev",
+    "test": "npm run build:dev && node test/smoke.mjs"
+  },
+  "dependencies": {
+    "@mediapipe/tasks-vision": "0.10.21"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "playwright": "^1.49.0"
+  }
+}
